@@ -42,13 +42,13 @@
    "fees_cum": 142.99355868400994,
    "episodes": 1,
    "order_count": 2,
-   "last_signal_ts": 1796292000,
+   "last_signal_ts": 1796364000,
    "last_parent_signal_ts": 0,
    "entry_fill_ts": null,
    "entry_event_id": null,
    "exit_due_ts": null,
    "peak_nav": 105585.26769527164,
-   "last_equity_hour": 498971,
+   "last_equity_hour": 498991,
    "pending": [],
    "data_status": "ok",
    "last_entry_signal_ts": 0
@@ -77,13 +77,13 @@
    "fees_cum": 0.0,
    "episodes": 0,
    "order_count": 0,
-   "last_signal_ts": 1796292000,
+   "last_signal_ts": 1796364000,
    "last_parent_signal_ts": 1792587600,
    "entry_fill_ts": null,
    "entry_event_id": null,
    "exit_due_ts": null,
    "peak_nav": 100000.0,
-   "last_equity_hour": 498971,
+   "last_equity_hour": 498991,
    "pending": [],
    "data_status": "ok",
    "last_entry_signal_ts": 0
@@ -113,56 +113,49 @@
    "fees_cum": 471.86523361002196,
    "episodes": 4,
    "order_count": 8,
-   "last_signal_ts": 1796292000,
+   "last_signal_ts": 1796364000,
    "last_parent_signal_ts": 0,
    "entry_fill_ts": null,
    "entry_event_id": null,
    "exit_due_ts": null,
-   "resting": {
-    "placed_ts": 1796296583,
-    "limit_px": 52838.36,
-    "qty": 1.8140965821663886,
-    "deadline_ts": 1796310983,
-    "signal_ts": 1796292000,
-    "event_id": "funding_z168_limit_entry_v1:1796292000"
-   },
+   "resting": null,
    "exit_signal_ts": null,
    "exit_reason": null,
    "peak_nav": 100528.64134482751,
-   "last_equity_hour": 498971,
+   "last_equity_hour": 498991,
    "pending": [],
    "data_status": "ok",
    "last_entry_signal_ts": 1795798800,
-   "last_z_eval_ts": 1796292000,
+   "last_z_eval_ts": 1796364000,
    "activation_ts": 1789922468,
    "activation_utc": "2026-09-20 16:41 UTC"
   }
  },
  "last_run": {
-  "time": "2026-12-03 11:16 UTC",
+  "time": "2026-12-04 07:44 UTC",
   "ok": true,
   "quote_ok": true,
   "funding_ok": true,
   "bars": 999,
-  "latest_bar": "2026-12-03 10:00 UTC",
+  "latest_bar": "2026-12-04 06:00 UTC",
   "orders": 0,
-  "opportunities": 1,
+  "opportunities": 2,
   "activated": false,
-  "seconds": 1.65
+  "seconds": 2.78
  },
- "updated_utc": "2026-12-03 11:16 UTC",
+ "updated_utc": "2026-12-04 07:44 UTC",
  "health": {
   "consec": {
    "no_funding": 0
   },
   "last_alert": {},
   "current_issues": [],
-  "checked_utc": "2026-12-03 11:16 UTC"
+  "checked_utc": "2026-12-04 07:44 UTC"
  },
  "funding_last": {
-  "newest_settlement_ts": 1796295600,
-  "newest_settlement_utc": "2026-12-03 11:00 UTC",
-  "fetched_utc": "2026-12-03 11:16 UTC",
-  "n_settlements": 8758
+  "newest_settlement_ts": 1796367600,
+  "newest_settlement_utc": "2026-12-04 07:00 UTC",
+  "fetched_utc": "2026-12-04 07:44 UTC",
+  "n_settlements": 8778
  }
 }
