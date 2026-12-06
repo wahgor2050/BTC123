@@ -42,13 +42,13 @@
    "fees_cum": 142.99355868400994,
    "episodes": 1,
    "order_count": 2,
-   "last_signal_ts": 1796522400,
+   "last_signal_ts": 1796558400,
    "last_parent_signal_ts": 0,
    "entry_fill_ts": null,
    "entry_event_id": null,
    "exit_due_ts": null,
    "peak_nav": 105585.26769527164,
-   "last_equity_hour": 499035,
+   "last_equity_hour": 499045,
    "pending": [],
    "data_status": "ok",
    "last_entry_signal_ts": 0
@@ -77,13 +77,13 @@
    "fees_cum": 0.0,
    "episodes": 0,
    "order_count": 0,
-   "last_signal_ts": 1796522400,
+   "last_signal_ts": 1796558400,
    "last_parent_signal_ts": 1792587600,
    "entry_fill_ts": null,
    "entry_event_id": null,
    "exit_due_ts": null,
    "peak_nav": 100000.0,
-   "last_equity_hour": 499035,
+   "last_equity_hour": 499045,
    "pending": [],
    "data_status": "ok",
    "last_entry_signal_ts": 0
@@ -113,7 +113,7 @@
    "fees_cum": 471.86523361002196,
    "episodes": 4,
    "order_count": 8,
-   "last_signal_ts": 1796522400,
+   "last_signal_ts": 1796558400,
    "last_parent_signal_ts": 0,
    "entry_fill_ts": null,
    "entry_event_id": null,
@@ -122,40 +122,40 @@
    "exit_signal_ts": null,
    "exit_reason": null,
    "peak_nav": 100528.64134482751,
-   "last_equity_hour": 499035,
+   "last_equity_hour": 499045,
    "pending": [],
    "data_status": "ok",
    "last_entry_signal_ts": 1795798800,
-   "last_z_eval_ts": 1796522400,
+   "last_z_eval_ts": 1796558400,
    "activation_ts": 1789922468,
    "activation_utc": "2026-09-20 16:41 UTC"
   }
  },
  "last_run": {
-  "time": "2026-12-06 03:49 UTC",
+  "time": "2026-12-06 13:12 UTC",
   "ok": true,
   "quote_ok": true,
   "funding_ok": true,
   "bars": 999,
-  "latest_bar": "2026-12-06 02:00 UTC",
+  "latest_bar": "2026-12-06 12:00 UTC",
   "orders": 0,
   "opportunities": 0,
   "activated": false,
-  "seconds": 1.09
+  "seconds": 1.7
  },
- "updated_utc": "2026-12-06 03:49 UTC",
+ "updated_utc": "2026-12-06 13:12 UTC",
  "health": {
   "consec": {
    "no_funding": 0
   },
   "last_alert": {},
   "current_issues": [],
-  "checked_utc": "2026-12-06 03:49 UTC"
+  "checked_utc": "2026-12-06 13:12 UTC"
  },
  "funding_last": {
-  "newest_settlement_ts": 1796526000,
-  "newest_settlement_utc": "2026-12-06 03:00 UTC",
-  "fetched_utc": "2026-12-06 03:49 UTC",
-  "n_settlements": 8822
+  "newest_settlement_ts": 1796562000,
+  "newest_settlement_utc": "2026-12-06 13:00 UTC",
+  "fetched_utc": "2026-12-06 13:12 UTC",
+  "n_settlements": 8832
  }
 }
