@@ -123,7 +123,7 @@
   (<a href="https://github.com/wahgor2050/BTC123/blob/main/btc_demo/lab/funding_candidate_spec.md">funding_candidate_spec.md</a>)。<br>
   A/B 成交模擬:mid=(bid+ask)/2,買=max(ask, mid×1.0002),賣=min(bid, mid×0.9998),每邊 0.1% 費用;
   呢啲係透明嘅紙上假設,唔係保證成交得到嘅價。<br>
-  每小時第 7 分鐘由 GitHub Actions 收集及保存;排程唔保證準時,超過 20 分鐘嘅入市機會會記做 missed,
+  GitHub Actions 每小時第 7 分鐘排程，另有後備檢查。歷史樣本有漏跑，請連同 missed 紀錄解讀。排程唔保證準時,超過 20 分鐘嘅入市機會會記做 missed,
   唔會用歷史價補做;到期平倉遲咗都會用新鮮報價執行並記低遲到時間。網頁閂咗嘅時候,後台每小時照樣記錄;
   瀏覽器只做顯示,永遠唔會落單。<br>
   <a href="../index.html">← 現有基準 bot 主頁</a> · 唔係投資建議。
@@ -375,14 +375,17 @@ function tables(){
 function statusline(){
   const lr=D.last_run||{};
   const stale = live===null;
-  // 伺服器記錄年齡:hourly workflow 應該每小時 commit 一次;超過 2.5 小時
+  // 伺服器記錄年齡:hourly workflow 應該每小時 commit 一次;錯過 20 分鐘入場時限
   // 就標紅 —— 「冇交易」同「lab 停咗更新」係兩回事,唔准撈埋一齊。
   let ageBadge="";
   if(lr.time){
     const t=Date.parse(lr.time.replace(" UTC","Z").replace(" ","T"));
     if(!isNaN(t)){
       const h=(Date.now()-t)/36e5;
-      if(h>2.5) ageBadge=` · <span class="badge red">lab 已 ${h.toFixed(1)} 小時冇更新 — 可能停咗</span>`;
+      const bar=Date.parse((lr.latest_bar||"").replace(" UTC","Z").replace(" ","T"));
+      const lag=Date.now()-(bar+3600000);
+      if(!lr.ok || !Number.isFinite(bar)) ageBadge=' · <span class="badge red">上次收集失敗或缺 K 線</span>';
+      else if(lag>=80*60000) ageBadge=` · <span class="badge red">lab 已 ${h.toFixed(1)} 小時冇更新 — 已過入場時限</span>`;
     }
   }
   const issues=((D.health||{}).current_issues)||[];

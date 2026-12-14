@@ -34,6 +34,8 @@ on:
   push:
     paths:
       - 'btc_forward_lab.py'
+      - 'lab_freshness.py'
+      - 'tests/test_lab_freshness.py'
       - 'btc_funding_signal.py'
       - 'btc_basis.py'
       - 'btc_lab_review.py'
@@ -59,6 +61,9 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          # Read latest ledger after acquiring the shared concurrency group.
+          ref: ${{ github.ref }}
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -73,18 +78,26 @@ jobs:
         if: github.event_name == 'push'
         run: python btc_forward_lab.py --dry-run
 
-      - name: Pause / resume a strategy (manual dispatch only)
-        if: github.event_name == 'workflow_dispatch' && (github.event.inputs.pause != '' || github.event.inputs.resume != '')
+      - name: Check whether this hour was already recorded
+        id: bar
+        if: github.event_name != 'push'
+        env:
+          PAUSE_ID: ${{ inputs.pause }}
+          RESUME_ID: ${{ inputs.resume }}
         run: |
-          if [ -n "${{ github.event.inputs.pause }}" ]; then
-            python btc_forward_lab.py --pause "${{ github.event.inputs.pause }}"
-          fi
-          if [ -n "${{ github.event.inputs.resume }}" ]; then
-            python btc_forward_lab.py --resume "${{ github.event.inputs.resume }}"
+          if [ -n "$PAUSE_ID" ] || [ -n "$RESUME_ID" ]; then
+            echo "mode=control" >> "$GITHUB_OUTPUT"
+            if [ -n "$PAUSE_ID" ]; then python btc_forward_lab.py --pause "$PAUSE_ID"; fi
+            if [ -n "$RESUME_ID" ]; then python btc_forward_lab.py --resume "$RESUME_ID"; fi
+          elif [ "$(python lab_freshness.py)" = yes ]; then
+            echo "mode=duplicate" >> "$GITHUB_OUTPUT"
+            echo "Closed candle already recorded. No duplicate paper run." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "mode=collect" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Run the forward lab on live market data
-        if: github.event_name != 'push' && !(github.event_name == 'workflow_dispatch' && (github.event.inputs.pause != '' || github.event.inputs.resume != ''))
+        if: steps.bar.outputs.mode == 'collect'
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -115,7 +128,7 @@ jobs:
           exit 1
 
       - name: Mirror btc_demo/ to Cloudflare Pages
-        if: always()
+        if: success() && steps.bar.outputs.mode != 'duplicate' && github.ref == 'refs/heads/main'
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
