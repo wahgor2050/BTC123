@@ -35,20 +35,20 @@
    "param_hash": "cbc923b3bee843d3",
    "paused": false,
    "start_cash": 100000.0,
-   "cash": 99800.96257142191,
-   "qty": 0.0,
-   "cost_basis": 0.0,
+   "cash": 67520.29599978449,
+   "qty": 0.6666011910123093,
+   "cost_basis": 32280.66657163742,
    "realized_pnl": -199.03742857808174,
-   "fees_cum": 207.04933615566281,
+   "fees_cum": 239.29775430914674,
    "episodes": 2,
-   "order_count": 4,
-   "last_signal_ts": 1798646400,
+   "order_count": 5,
+   "last_signal_ts": 1798650000,
    "last_parent_signal_ts": 0,
    "entry_fill_ts": null,
    "entry_event_id": null,
    "exit_due_ts": null,
    "peak_nav": 105585.26769527164,
-   "last_equity_hour": 499625,
+   "last_equity_hour": 499626,
    "pending": [],
    "data_status": "ok",
    "last_entry_signal_ts": 0
@@ -77,13 +77,13 @@
    "fees_cum": 0.0,
    "episodes": 0,
    "order_count": 0,
-   "last_signal_ts": 1798646400,
+   "last_signal_ts": 1798650000,
    "last_parent_signal_ts": 1798639200,
    "entry_fill_ts": null,
    "entry_event_id": null,
    "exit_due_ts": null,
    "peak_nav": 100000.0,
-   "last_equity_hour": 499625,
+   "last_equity_hour": 499626,
    "pending": [],
    "data_status": "ok",
    "last_entry_signal_ts": 0
@@ -113,7 +113,7 @@
    "fees_cum": 825.8907527199291,
    "episodes": 7,
    "order_count": 14,
-   "last_signal_ts": 1798646400,
+   "last_signal_ts": 1798650000,
    "last_parent_signal_ts": 0,
    "entry_fill_ts": null,
    "entry_event_id": null,
@@ -122,40 +122,40 @@
    "exit_signal_ts": null,
    "exit_reason": null,
    "peak_nav": 100528.64134482751,
-   "last_equity_hour": 499625,
+   "last_equity_hour": 499626,
    "pending": [],
    "data_status": "ok",
    "last_entry_signal_ts": 1798444800,
-   "last_z_eval_ts": 1798646400,
+   "last_z_eval_ts": 1798650000,
    "activation_ts": 1789922468,
    "activation_utc": "2026-09-20 16:41 UTC"
   }
  },
  "last_run": {
-  "time": "2026-12-30 17:02 UTC",
+  "time": "2026-12-30 18:02 UTC",
   "ok": true,
   "quote_ok": true,
   "funding_ok": true,
   "bars": 999,
-  "latest_bar": "2026-12-30 16:00 UTC",
-  "orders": 0,
-  "opportunities": 0,
+  "latest_bar": "2026-12-30 17:00 UTC",
+  "orders": 1,
+  "opportunities": 1,
   "activated": false,
-  "seconds": 1.79
+  "seconds": 2.31
  },
- "updated_utc": "2026-12-30 17:02 UTC",
+ "updated_utc": "2026-12-30 18:02 UTC",
  "health": {
   "consec": {
    "no_funding": 0
   },
   "last_alert": {},
   "current_issues": [],
-  "checked_utc": "2026-12-30 17:02 UTC"
+  "checked_utc": "2026-12-30 18:02 UTC"
  },
  "funding_last": {
-  "newest_settlement_ts": 1798650000,
-  "newest_settlement_utc": "2026-12-30 17:00 UTC",
-  "fetched_utc": "2026-12-30 17:02 UTC",
-  "n_settlements": 9077
+  "newest_settlement_ts": 1798653600,
+  "newest_settlement_utc": "2026-12-30 18:00 UTC",
+  "fetched_utc": "2026-12-30 18:02 UTC",
+  "n_settlements": 9078
  }
 }
