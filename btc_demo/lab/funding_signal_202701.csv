@@ -1,0 +1,4 @@
+ts,time,strategy,bar_ts,bar_time,settlement_ts,settlement_age_sec,rate,z,position,resting_limit_px,resting_deadline_ts,action,schema
+1798765335,2027-01-01 01:02 UTC,funding_z168_limit_entry_v1,1798754400,2026-12-31 22:00 UTC,1798754400,0,1.135227083e-05,1.0134,flat,,,,1
+1798765335,2027-01-01 01:02 UTC,funding_z168_limit_entry_v1,1798758000,2026-12-31 23:00 UTC,1798758000,0,1.266151667e-05,1.1542,flat,,,,1
+1798765335,2027-01-01 01:02 UTC,funding_z168_limit_entry_v1,1798761600,2027-01-01 00:00 UTC,1798761600,0,1.691095833e-06,-0.1017,flat,,,,1
