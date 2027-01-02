@@ -1,0 +1,2 @@
+order_id,event_id,strategy,side,decision_ts,request_ts,quote_exchange_ts,bid,ask,mid,quote_size,fill_price,qty,gross_notional,fee,cash_before,qty_before,cash_after,qty_after,basis_after,realized_pnl_delta,reason,signal_ts,exit_due_ts,lateness_sec,diag_fill_price,diag_fee,schema
+funding_z168_limit_entry_v1:1798840800:BUY,funding_z168_limit_entry_v1:1798840800,funding_z168_limit_entry_v1,BUY,1798851758,1798851758.31,1798851757,46788.9,46788.91,46788.9,,47425.01,2.0940672,99311.16,19.86,99331.02,0.0,0.0,2.0940672,99331.02,0.0,limit_fill_entry,1798840800,,7063,46798.26,98.0,1
