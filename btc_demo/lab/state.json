@@ -42,13 +42,13 @@
    "fees_cum": 239.29775430914674,
    "episodes": 2,
    "order_count": 5,
-   "last_signal_ts": 1798862400,
+   "last_signal_ts": 1798866000,
    "last_parent_signal_ts": 0,
    "entry_fill_ts": null,
    "entry_event_id": null,
    "exit_due_ts": null,
    "peak_nav": 105585.26769527164,
-   "last_equity_hour": 499685,
+   "last_equity_hour": 499686,
    "pending": [],
    "data_status": "ok",
    "last_entry_signal_ts": 0
@@ -77,13 +77,13 @@
    "fees_cum": 0.0,
    "episodes": 0,
    "order_count": 0,
-   "last_signal_ts": 1798862400,
+   "last_signal_ts": 1798866000,
    "last_parent_signal_ts": 1798639200,
    "entry_fill_ts": null,
    "entry_event_id": null,
    "exit_due_ts": null,
    "peak_nav": 100000.0,
-   "last_equity_hour": 499685,
+   "last_equity_hour": 499686,
    "pending": [],
    "data_status": "ok",
    "last_entry_signal_ts": 0
@@ -113,7 +113,7 @@
    "fees_cum": 845.7529843463744,
    "episodes": 7,
    "order_count": 15,
-   "last_signal_ts": 1798862400,
+   "last_signal_ts": 1798866000,
    "last_parent_signal_ts": 0,
    "entry_fill_ts": 1798851600,
    "entry_event_id": "funding_z168_limit_entry_v1:1798840800",
@@ -122,40 +122,40 @@
    "exit_signal_ts": null,
    "exit_reason": null,
    "peak_nav": 100528.64134482751,
-   "last_equity_hour": 499685,
+   "last_equity_hour": 499686,
    "pending": [],
    "data_status": "ok",
    "last_entry_signal_ts": 1798840800,
-   "last_z_eval_ts": 1798862400,
+   "last_z_eval_ts": 1798866000,
    "activation_ts": 1789922468,
    "activation_utc": "2026-09-20 16:41 UTC"
   }
  },
  "last_run": {
-  "time": "2027-01-02 05:02 UTC",
+  "time": "2027-01-02 06:02 UTC",
   "ok": true,
   "quote_ok": true,
   "funding_ok": true,
   "bars": 999,
-  "latest_bar": "2027-01-02 04:00 UTC",
+  "latest_bar": "2027-01-02 05:00 UTC",
   "orders": 0,
   "opportunities": 0,
   "activated": false,
-  "seconds": 1.76
+  "seconds": 1.7
  },
- "updated_utc": "2027-01-02 05:02 UTC",
+ "updated_utc": "2027-01-02 06:02 UTC",
  "health": {
   "consec": {
    "no_funding": 0
   },
   "last_alert": {},
   "current_issues": [],
-  "checked_utc": "2027-01-02 05:02 UTC"
+  "checked_utc": "2027-01-02 06:02 UTC"
  },
  "funding_last": {
-  "newest_settlement_ts": 1798866000,
-  "newest_settlement_utc": "2027-01-02 05:00 UTC",
-  "fetched_utc": "2027-01-02 05:02 UTC",
-  "n_settlements": 9137
+  "newest_settlement_ts": 1798869600,
+  "newest_settlement_utc": "2027-01-02 06:00 UTC",
+  "fetched_utc": "2027-01-02 06:02 UTC",
+  "n_settlements": 9138
  }
 }
